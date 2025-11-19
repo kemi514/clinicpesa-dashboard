@@ -1,0 +1,287 @@
+/* -------- GLOBAL ------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f6f7f8;
+}
+
+/* Centered mobile container */
+.dashboard-container {
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* ---------- HEADER ---------- */
+.header {
+  text-align: center;
+  margin-top: 1rem;
+  position: relative;
+  background: #0b4156;
+  padding: 2rem 1rem 4.5rem; /* bottom padding added */
+  border-bottom-left-radius: 50% 20%;
+  border-bottom-right-radius: 50% 20%;
+}
+
+.header-buttons {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+}
+
+.header-btn {
+  width: 32px;
+  height: 32px;
+  font-size: 22px;
+  color: #F2C94C;
+  background: none;
+  border: none;
+}
+
+.header-title {
+  color: white;
+  padding: 10px 28px;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.header-subtext {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+/* ---------- SAVINGS CARD ---------- */
+.savings-card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  padding-top: 32px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+
+  /* 👇 This pulls the card UP over the header */
+  margin-top: -60px;
+  width: 85%;
+  margin-left: auto;
+  margin-right: auto;
+  z-index: 10;
+  position: relative;
+}
+.savings-tag {
+  position: absolute;
+  top: -12px;
+  left: 12px;
+  background: #e9f3f6;
+  color: #0b5972;
+  padding: 6px 14px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.balance-label {
+  text-align: center;
+  color: #666;
+  font-size: 14px;
+}
+
+.balance-value {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  font-size: 32px;
+  color: #0b5972;
+  font-weight: 800;
+}
+
+.balance-value button {
+  font-size: 22px;
+  color: #0b5972;
+  background: none;
+  border: none;
+}
+
+.savings-meta {
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #555;
+}
+
+.savings-actions {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-around;
+}
+
+.savings-actions button {
+  background: none;
+  border: none;
+  font-size: 14px;
+  color: #0b5972;
+  border-left: 1px solid #F2C94C;
+  font-weight: 600;
+}
+
+
+/* slider dots */
+.slider-dots {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+
+.dot-active {
+  width: 28px;
+  height: 5px;
+  border-radius: 4px;
+  background: #F2C94C;
+}
+
+.dot {
+  width: 10px;
+  height: 5px;
+  border-radius: 4px;
+  background: #dcdcdc;
+}
+
+/* ---------- TAB MENU ---------- */
+.tab-menu {
+  margin-top: 32px;
+  position: relative;
+}
+
+.tab-menu-container {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tab-menu-container button {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  outline: none;
+  cursor: pointer;
+  font: inherit;
+}
+
+.tab-active {
+  color: #0b5972;
+}
+
+.tab-inactive {
+  color: #a3a3a3;
+}
+
+/* Animated underline */
+.tab-underline-animated {
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 130px;
+  height: 4px;
+  background: #F2C94C;
+  border-radius: 4px;
+  transition: transform 0.3s ease;
+}
+
+
+/* active & inactive text colors */
+.tab-active {
+  color: #0b5972;
+}
+
+.tab-inactive {
+  color: #a3a3a3;
+}
+
+.tab-underline {
+  margin-top: 4px;
+  height: 4px;
+  width: 130px;
+  background: #F2C94C;
+  border-radius: 4px;
+}
+
+.tab-underline {
+  margin-top: 4px;
+  height: 4px;
+  width: 130px;
+  background: #F2C94C;
+  border-radius: 4px;
+}
+
+/* ---------- ACTION CARDS ---------- */
+.action-grid {
+  margin-top: 26px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.action-card {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: 0.2s ease;
+  border: none;
+
+  /* Center everything */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+}
+
+.action-card:hover {
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+.action-icon-box {
+  width: 40px;
+  height: 40px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 10px;
+
+  /* Center SVG */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-title {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #505050;
+  font-weight: 500;
+
+  /* align under icon */
+  text-align: center;
+}
+
+
+.footer-text {
+  margin-top: 36px;
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+}
+
+.footer-text span {
+  color: #0b5972;
+  text-decoration: underline;
+}
